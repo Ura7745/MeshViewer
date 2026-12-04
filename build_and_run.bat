@@ -6,7 +6,7 @@ cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=%VCPKG_ROOT%\scripts\buildsystems\vcp
 if errorlevel 1 goto fail
 cmake --build build --config Debug
 if errorlevel 1 goto fail
-build\Debug\My3DViewer.exe
+build\Debug\MeshViewer.exe
 pause
 exit /b 0
 :fail
